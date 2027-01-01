@@ -6,21 +6,22 @@
   <a href="https://portfolio-nielson.vercel.app/pt"><img src="https://img.shields.io/badge/Portf%C3%B3lio-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
   <a href="https://linkedin.com/in/nielsongomesdev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:nielsongomes16@gmail.com"><img src="https://img.shields.io/badge/E--mail-18181b?style=for-the-badge&logo=gmail&logoColor=ef4444" alt="E-mail" /></a>
+  <a href="https://www.credly.com/badges/c75cf850-8b7f-4a50-8167-9d8688174f1c/public_url"><img src="https://img.shields.io/badge/AWS%20Certified-232F3E?style=for-the-badge" alt="AWS Certified" /></a>
 </p>
 
 ## Stack
 
 <p align="center">
   <sub>FRONT-END</sub><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,figma" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, Figma" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,vite,tailwind,html,css,figma" alt="TypeScript, JavaScript, React, Next.js, Vue, Vite, Tailwind CSS, HTML, CSS, Figma" />
 </p>
 <p align="center">
   <sub>BACK-END E DADOS</sub><br />
   <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,supabase,mongodb" alt="Node.js, Express, Prisma, PostgreSQL, Supabase, MongoDB" />
 </p>
 <p align="center">
-  <sub>FERRAMENTAS</sub><br />
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vitest" alt="Git, GitHub, GitLab, Docker, Vitest" />
+  <sub>NUVEM E FERRAMENTAS</sub><br />
+  <img src="https://skillicons.dev/icons?i=aws,vercel,docker,git,github,gitlab,vitest" alt="AWS, Vercel, Docker, Git, GitHub, GitLab, Vitest" />
 </p>
 
 ## Atividade no GitHub
